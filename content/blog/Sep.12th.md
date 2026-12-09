@@ -1,0 +1,1 @@
+I have been lost in my past. I always talked about how determined and diligent I WAS back then, but in reality these characters have faded to a great extent, at least as I recognize. Some characters persist only with practice. Practice is almost the best and the only way to exert influence on oneself.
